@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.27.0"
+  version: "2.27.1"
 
 package:
   name: nxsconfigserver
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/nexdatas/nxsconfigserver/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b81332d9a02190c37c3f7078be378ee9bc4d0ccc33e99a8312ba9610caf32cc2
+  sha256: 404d0f118fd6665cb9dee8eba35e02043cda27c7f20a7e603dd652bb6bb32f87
 
 build:
   noarch: python
